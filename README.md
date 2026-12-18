@@ -1,3 +1,6 @@
+<img width="893" height="572" alt="image" src="https://github.com/user-attachments/assets/7f2324c8-9405-499d-9197-5e2967060ac6" />
+
+
 Hearth & Hand: Clash of Cards is a fantasy digital card game that blends the cozy, inviting feel of a classic medieval tavern duel with a sharp, dark-fantasy edge.
 
 Core Features & Gameplay Loop
